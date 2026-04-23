@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Legacy - Aksum</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="trade.html">Trade</a>
+    <a href="culture.html">Culture</a>
+    <a href="government.html">Government</a>
+    <a href="legacy.html">Legacy</a>
+    <a href="sources.html">Sources</a>
+</nav>
+
+<div class="container">
+    <h1>Legacy</h1>
+
+    <img src="d20d643e-a804-416d-b8e9-4583570c2cb0.webp">
+
+    <div class="card">
+        <p>Aksum influenced trade, religion, and culture in Africa, Rome, and many other places up to today.</p>
+    </div>
+
+    <!-- Fun Fact -->
+    <button onclick="showFact()">Fun Fact!!!</button>
+    <p id="fact"></p>
+
+    <!-- QUIZ 1 -->
+    <div class="card">
+        <h3>Quick Quiz</h3>
+        <p>What did Aksum trade the most?</p>
+
+        <button onclick="checkAnswer('wrong', 'q1')">Glass</button>
+        <button onclick="checkAnswer('correct', 'q1')">Gold & Ivory</button>
+        <button onclick="checkAnswer('wrong', 'q1')">Plastic</button>
+
+        <p id="q1"></p>
+    </div>
+
+    <!-- QUIZ 2 -->
+    <div class="card">
+        <p>What religion did Aksum officially adopt?</p>
+
+        <button onclick="checkAnswer('wrong', 'q2')">Islam</button>
+        <button onclick="checkAnswer('correct', 'q2')">Christianity</button>
+        <button onclick="checkAnswer('wrong', 'q2')">Buddhism</button>
+
+        <p id="q2"></p>
+    </div>
+
+    <!-- QUIZ 3 -->
+    <div class="card">
+        <p>Who ruled the Aksum Empire?</p>
+
+        <button onclick="checkAnswer('correct', 'q3')">Kings</button>
+        <button onclick="checkAnswer('wrong', 'q3')">Presidents</button>
+        <button onclick="checkAnswer('wrong', 'q3')">Farmers</button>
+
+        <p id="q3"></p>
+    </div>
+
+    <!-- QUIZ 4 -->
+    <div class="card">
+        <p>What language did the people of Aksum use?</p>
+
+        <button onclick="checkAnswer('wrong', 'q4')">Latin</button>
+        <button onclick="checkAnswer('wrong', 'q4')">Arabic</button>
+        <button onclick="checkAnswer('correct', 'q4')">Ge'ez</button>
+
+        <p id="q4"></p>
+    </div>
+
+    <!-- QUIZ 5 -->
+    <div class="card">
+        <p>What is Aksum famous for building?</p>
+
+        <button onclick="checkAnswer('wrong', 'q5')">Skyscrapers</button>
+        <button onclick="checkAnswer('wrong', 'q5')">Bridges</button>
+        <button onclick="checkAnswer('correct', 'q5')">Obelisks (stelae)</button>
+
+        <p id="q5"></p>
+    </div>
+
+</div>
+
+<!-- JAVASCRIPT -->
+<script>
+function showFact() {
+    document.getElementById("fact").innerHTML =
+    "Aksum was one of the only African empires to mint coins!";
+}
+
+function checkAnswer(answer, id) {
+    if(answer === 'correct') {
+        document.getElementById(id).innerHTML = "Correct!";
+    } else {
+        document.getElementById(id).innerHTML = "Try again!";
+    }
+}
+</script>
+
+</body>
+</html>
